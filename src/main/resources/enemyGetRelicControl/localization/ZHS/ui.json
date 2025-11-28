@@ -1,0 +1,10 @@
+{
+  "enemyGetRelicControl:MyModConfig": {
+    "TEXT_DICT": {
+      "NumberStart":"从第几个遗物开始",
+      "NumberRange": "囊括几个有效遗物",
+      "Congyouwangzuo": "从右往左"
+    }
+
+  }
+}

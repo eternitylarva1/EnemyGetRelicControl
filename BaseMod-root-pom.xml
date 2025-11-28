@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- BaseMod根POM -->
+    <groupId>basemod</groupId>
+    <artifactId>BaseMod-root</artifactId>
+    <version>5.56.0</version>
+    <packaging>pom</packaging>
+
+    <name>BaseMod Root</name>
+    <description>BaseMod根POM，避免POM解析问题</description>
+
+    <modules>
+        <module>basemod</module>
+    </modules>
+</project>

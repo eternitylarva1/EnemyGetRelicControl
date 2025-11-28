@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- ModTheSpire主依赖 -->
+    <groupId>com.evacipated.cardcrawl</groupId>
+    <artifactId>ModTheSpire</artifactId>
+    <version>3.23.2</version>
+    <packaging>jar</packaging>
+
+    <name>ModTheSpire</name>
+    <description>Slay the Spire的Mod加载器</description>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.megacrit.cardcrawl</groupId>
+            <artifactId>slaythespire</artifactId>
+            <version>2020-11-30</version>
+        </dependency>
+    </dependencies>
+</project>
